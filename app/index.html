@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Engineering Mastery — Interactive Bilingual Learning Path</title>
+  <meta name="description" content="A bilingual (English & Roman Urdu) interactive learning path covering 8 engineering domains, 35 chapters, and 106 structured lessons with 80% mastery assessments." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F6E8C'/%3E%3Ctext x='16' y='21' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='14' font-weight='700'%3ETE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Header Bar -->
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle chapter menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">TE</div>
+        <div class="brand-text">
+          <div id="brandTitle" class="brand-title">Tech Engineering Mastery</div>
+          <div id="brandSub" class="brand-sub">Interactive Learning Path · 8 Domains · 35 Chapters</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <!-- Language Switcher -->
+      <div class="segmented" role="group" aria-label="Language switch">
+        <button id="langEnBtn" class="seg-btn active" type="button" data-lang="en">EN</button>
+        <button id="langUrBtn" class="seg-btn" type="button" data-lang="ur">Roman Urdu</button>
+      </div>
+
+      <!-- Theme Switcher -->
+      <div class="segmented" role="group" aria-label="Theme switch">
+        <button id="themeLightBtn" class="seg-btn active" type="button" data-theme="light" title="Light Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <button id="themeBalancedBtn" class="seg-btn" type="button" data-theme="balanced" title="Balanced Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+          <span class="theme-label">Balanced</span>
+        </button>
+        <button id="themeDarkBtn" class="seg-btn" type="button" data-theme="dark" title="Dark Mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="theme-label">Dark</span>
+        </button>
+      </div>
+
+      <!-- Reset Progress -->
+      <button id="resetOpenBtn" class="icon-btn" type="button" title="Reset Progress" aria-label="Reset Progress">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Prominent Visual Learning Timeline & Overall Progress Strip -->
+  <section class="timeline-strip" aria-label="Overall learning progress and domain timeline">
+    <div class="timeline-inner">
+      <div class="timeline-top-row">
+        <div class="overall-progress-group">
+          <span id="overallLabel" class="overall-label">Overall Progress</span>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallProgressBarWrap">
+            <div id="overallProgressFill" class="progress-fill" style="width: 0%;"></div>
+          </div>
+          <span id="overallPercent" class="stat-chip" style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;">0%</span>
+        </div>
+        <div class="overall-stats">
+          <span class="stat-chip"><span id="chaptersStatLabel">Chapters</span>: <strong id="chaptersStatVal">0/35</strong></span>
+          <span class="stat-chip"><span id="topicsStatLabel">Topics</span>: <strong id="topicsStatVal">0/106</strong></span>
+        </div>
+      </div>
+      <div id="timelineDomains" class="timeline-domains" role="list"></div>
+    </div>
+  </section>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+  <!-- Main Workspace -->
+  <div class="workspace">
+    <!-- Left Sidebar: Chapter Progression -->
+    <aside id="sidebar" class="sidebar" aria-label="Curriculum chapters">
+      <div class="sidebar-heading">
+        <span id="sidebarHeadingLabel">Learning Path</span>
+        <span id="sidebarUnlockedCount">1/35</span>
+      </div>
+      <nav id="chapterNav"></nav>
+    </aside>
+
+    <!-- Main Study Content -->
+    <main class="content-area" id="mainContent">
+      <div id="contentContainer" class="content-container"></div>
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+  </div>
+
+  <!-- Reset Confirmation Modal -->
+  <div id="resetModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal-card">
+      <h3 id="resetModalTitle">Reset all learning progress?</h3>
+      <p id="resetModalBody">This will clear all completed topics, quiz scores, and locked/unlocked chapter status. Only Chapter 1 will remain accessible.</p>
+      <div class="modal-actions">
+        <button id="resetCancelBtn" class="btn btn-secondary" type="button">Cancel</button>
+        <button id="resetConfirmBtn" class="btn btn-danger" type="button">Yes, Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="curriculum-data.js"></script>
+  <script src="i18n.js"></script>
+  <script src="diagrams.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
