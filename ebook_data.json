@@ -3,7 +3,7 @@
     "title_en": "Modern Software, Cloud, DevOps, Cybersecurity, System Design & AI/LLM Engineering — Structured Raw Curriculum",
     "title_ur_hi": "Modern Software, Cloud, DevOps, Cybersecurity, System Design aur AI/LLM Engineering — Structured Raw Curriculum",
     "phase": "Phase 1 — Structured Educational Content Collection (No covers, graphics, layouts, or PDFs)",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "languages": [
       "en",
       "ur_hi"
@@ -24,10 +24,10 @@
     "counts": {
       "domains": 8,
       "learning_paths": 15,
-      "modules": 32,
-      "chapters": 34,
-      "sections": 100,
-      "essential_sections": 90,
+      "modules": 33,
+      "chapters": 35,
+      "sections": 106,
+      "essential_sections": 96,
       "optional_advanced_sections": 10
     },
     "sources": [
@@ -86,6 +86,14 @@
         "creator": "HackProduct (@HACKPRODUCT)",
         "status": "accessible_verbatim",
         "extracted_count": 15
+      },
+      {
+        "id": "Ref8",
+        "url": "https://www.facebook.com/share/r/1GuSCmZQiq/",
+        "canonical_url": "https://www.facebook.com/reel/1374559841280052",
+        "creator": "HelloWorldavani",
+        "status": "accessible_verbatim_1_project_pill_obscured",
+        "extracted_count": 115
       }
     ]
   },
@@ -434,7 +442,8 @@
                       "title_ur_hi": "Bash Scripting ki Basic Samajh",
                       "priority": "Essential",
                       "source_refs": [
-                        "Ref5 #14"
+                        "Ref5 #14",
+                        "Ref8 Slide 4"
                       ],
                       "tools_and_technologies": [
                         "Bash",
@@ -442,12 +451,14 @@
                       ],
                       "subtopics": [
                         "Shebang",
+                        "Variables, Functions, Loops & Conditionals",
+                        "File & Error Handling",
                         "Exit Codes",
                         "Fail-fast (`set -e`)",
                         "Safe Quoting"
                       ],
-                      "explanations_en": "A Bash script bundles shell commands into a reusable file to automate repetitive tasks like backups, log cleanup, and environment checks. Reliable production scripts start with `#!/usr/bin/env bash`, enable `set -euo pipefail` so failures stop immediately instead of continuing silently, quote variables (`\"$path\"`) to prevent space-related bugs, and check exit codes (`0` means success, non-zero means failure).",
-                      "explanations_ur_hi": "Bash script ek file hai jisme Linux commands likh kar roz ke repeat kaam (backups, checks) automate karte hain. Safe scripts `#!/usr/bin/env bash` aur `set -euo pipefail` se shuru hoti hain taake error aate hi ruk jayein, variables quotes mein (`\"$path\"`) rakhti hain, aur exit codes (`0` = kamyab, non-zero = error) check karti hain.",
+                      "explanations_en": "A Bash script bundles shell commands into a reusable file to automate repetitive tasks like backups, log cleanup, and environment checks. Core building blocks include **variables, functions, loops, conditionals (`if`/`elif`), and file/error handling** (Ref 8 Slide 4). Reliable production scripts start with `#!/usr/bin/env bash`, enable `set -euo pipefail` so failures stop immediately instead of continuing silently, quote variables (`\"$path\"`) to prevent space-related bugs, and check exit codes (`0` means success, non-zero means failure).",
+                      "explanations_ur_hi": "Bash script ek file hai jisme Linux commands likh kar roz ke repeat kaam (backups, checks) automate karte hain. Core building blocks hain: **variables, functions, loops, conditions (`if`/`elif`), aur file/error handling** (Ref 8 Slide 4). Safe scripts `#!/usr/bin/env bash` aur `set -euo pipefail` se shuru hoti hain taake error aate hi ruk jayein, variables quotes mein (`\"$path\"`) rakhti hain, aur exit codes (`0` = kamyab, non-zero = error) check karti hain.",
                       "practical_examples": {
                         "en": [
                           "A 10-line script that compresses logs, uploads them to cloud storage, and exits non-zero if the upload fails so CI alerts you.",
@@ -489,7 +500,8 @@
                       "title_ur_hi": "Cron Jobs (Time Par Chalne Wale Kaam)",
                       "priority": "Essential",
                       "source_refs": [
-                        "Ref5 #20"
+                        "Ref5 #20",
+                        "Ref8 Slide 1"
                       ],
                       "tools_and_technologies": [
                         "cron",
@@ -535,6 +547,64 @@
                       ],
                       "domain_connections": [
                         "D4 (Automated Backups & Maintenance)"
+                      ]
+                    },
+                    {
+                      "id": "S1.1.2.6",
+                      "title_en": "Linux Filesystem Hierarchy, Users/Groups & Package Management",
+                      "title_ur_hi": "Linux Filesystem Hierarchy, Users/Groups aur Package Management",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 1"
+                      ],
+                      "tools_and_technologies": [
+                        "Linux",
+                        "apt",
+                        "dnf/yum",
+                        "useradd",
+                        "usermod",
+                        "sudo"
+                      ],
+                      "subtopics": [
+                        "Key directories (`/etc`, `/var`, `/home`, `/usr`, `/tmp`, `/proc`)",
+                        "Managing users, groups & `sudo`",
+                        "Installing & updating packages safely"
+                      ],
+                      "explanations_en": "Linux organizes every file under one root directory (`/`): `/etc` holds system configs, `/var` stores logs and variable data (`/var/log`), `/home` holds user folders, `/usr` stores installed programs, `/tmp` stores temporary files, and `/proc` exposes live kernel/process info. **Users and groups** isolate workloads—create dedicated service users instead of running apps as `root` and grant limited `sudo` privileges. **Package managers** (`apt` on Ubuntu/Debian, `dnf`/`yum` on RHEL/Fedora) install, verify, and patch software cleanly.",
+                      "explanations_ur_hi": "Linux mein har file ek root folder (`/`) ke neeche hoti hai: `/etc` mein configs, `/var` mein logs (`/var/log`), `/home` mein user files, `/usr` mein programs, `/tmp` mein temporary files, aur `/proc` mein live process info hoti hai. **Users aur groups** apps ko alag rakhte hain—apps `root` ke bajaye dedicated user se chalayein aur limited `sudo` dein. **Package managers** (`apt`, `dnf`/`yum`) software safely install aur update karte hain.",
+                      "practical_examples": {
+                        "en": [
+                          "Debugging an Nginx error starts by checking config in `/etc/nginx/` and logs in `/var/log/nginx/error.log`.",
+                          "Installing a tool on Ubuntu with `sudo apt update && sudo apt install -y curl jq` pulls verified signed packages automatically."
+                        ],
+                        "ur_hi": [
+                          "Nginx error debug karne ke liye `/etc/nginx/` mein config aur `/var/log/nginx/error.log` mein logs check kiye jate hain.",
+                          "Ubuntu par `sudo apt update && sudo apt install -y curl jq` verified packages cleanly install kar deta hai."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "Package Manager",
+                          "definition_en": "Tool that downloads, installs, tracks, and updates signed OS software packages.",
+                          "definition_ur_hi": "Tool jo OS software packages ko safely install aur update karta hai."
+                        },
+                        {
+                          "term": "sudo",
+                          "definition_en": "Command allowing authorized users to run specific admin actions safely without logging in as root.",
+                          "definition_ur_hi": "Authorized user ko zaroori admin command chalane ki permission dene wali command."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S1.1.2.1",
+                        "S1.1.2.2"
+                      ],
+                      "further_learning_topics": [
+                        "Disk usage checks (`df -h`, `du -sh`)",
+                        "Symbolic links (`ln -s`)"
+                      ],
+                      "domain_connections": [
+                        "D3 (Dockerfile `apt-get` optimization)",
+                        "D5 (Least Privilege & Patch Management)"
                       ]
                     }
                   ]
@@ -768,6 +838,64 @@
                       "domain_connections": [
                         "D3 (Ansible Automation)",
                         "D5 (Asymmetric Cryptography & Zero Trust)"
+                      ]
+                    },
+                    {
+                      "id": "S1.1.3.5",
+                      "title_en": "OSI & TCP/IP Models, IP Addressing, Subnetting (CIDR), DHCP & Common Ports",
+                      "title_ur_hi": "OSI aur TCP/IP Model, IP Addressing, Subnetting (CIDR), DHCP aur Common Ports",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 2"
+                      ],
+                      "tools_and_technologies": [
+                        "IPv4/IPv6",
+                        "CIDR",
+                        "DHCP",
+                        "TCP/UDP Ports"
+                      ],
+                      "subtopics": [
+                        "7-layer OSI vs 4-layer TCP/IP",
+                        "Public vs Private IPs",
+                        "CIDR Subnetting (`/24`, `/16`)",
+                        "DHCP auto-IP assignment",
+                        "Essential network ports"
+                      ],
+                      "explanations_en": "The **OSI Model** divides networking into 7 learning layers (Physical → Data Link → Network → Transport → Session → Presentation → Application), while the real internet runs on the simpler 4-layer **TCP/IP Model** (Network Access, Internet/IP, Transport TCP/UDP, Application HTTP/DNS). **IP addresses** identify machines; **Subnetting with CIDR** (e.g., `10.0.0.0/16` split into `/24` subnets of ~256 addresses) carves networks into clean isolated zones (like AWS VPCs). **DHCP** automatically hands IP addresses, gateway, and DNS settings to devices joining a network. Memorize essential **ports**: `22` (SSH), `53` (DNS), `80` (HTTP), `443` (HTTPS), `3306` (MySQL), `5432` (PostgreSQL), `6379` (Redis).",
+                      "explanations_ur_hi": "**OSI Model** networking ko 7 layers mein samjhata hai (Physical → Data Link → Network → Transport → Session → Presentation → Application); asli internet 4-layer **TCP/IP Model** par chalta hai (Network Access, Internet/IP, Transport TCP/UDP, Application). **Subnetting (CIDR)** (jaise `10.0.0.0/16` ko chhote `/24` subnets mein todna) VPCs aur office networks ko alag zones mein baantta hai. **DHCP** network join karne wale device ko auto IP aur DNS deta hai. Zaroori **ports** yaad rakhein: `22` (SSH), `53` (DNS), `80` (HTTP), `443` (HTTPS), `3306` (MySQL), `5432` (PostgreSQL), `6379` (Redis).",
+                      "practical_examples": {
+                        "en": [
+                          "In an AWS VPC `10.0.0.0/16` (65,536 IPs), you carve `10.0.1.0/24` for a public load-balancer subnet and `10.0.2.0/24` for a private database subnet.",
+                          "Knowing port `5432` (PostgreSQL) immediately tells you to block it on public firewall rules while keeping port `443` (HTTPS) open."
+                        ],
+                        "ur_hi": [
+                          "AWS VPC `10.0.0.0/16` ko `10.0.1.0/24` (public LB) aur `10.0.2.0/24` (private DB) subnets mein divide kiya jata hai.",
+                          "Port `5432` (Postgres) public firewall par band aur `443` (HTTPS) khula rakha jata hai."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "CIDR",
+                          "definition_en": "Classless Inter-Domain Routing — notation like `/24` defining subnet size and IP range.",
+                          "definition_ur_hi": "`/24` ya `/16` jaisi notation jo subnet ka size aur IP range batati hai."
+                        },
+                        {
+                          "term": "DHCP",
+                          "definition_en": "Dynamic Host Configuration Protocol — automatically assigns IP, subnet mask, gateway, and DNS.",
+                          "definition_ur_hi": "Protocol jo naye device ko auto IP address aur network settings deta hai."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S1.1.3.1",
+                        "S1.1.3.2"
+                      ],
+                      "further_learning_topics": [
+                        "NAT Gateways & private-to-internet routing",
+                        "IPv6 addressing basics"
+                      ],
+                      "domain_connections": [
+                        "D3 (AWS VPC & Subnets)",
+                        "D5 (Firewalls & Network Segmentation)"
                       ]
                     }
                   ]
@@ -2459,6 +2587,65 @@
                       "domain_connections": [
                         "D5 (Cloud Security, IAM & Compliance)"
                       ]
+                    },
+                    {
+                      "id": "S3.1.1.3",
+                      "title_en": "Core AWS Services Primer & CloudFormation (with Azure/GCP Equivalents)",
+                      "title_ur_hi": "Core AWS Services aur CloudFormation (Azure/GCP Equivalents ke Saath)",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 7"
+                      ],
+                      "tools_and_technologies": [
+                        "AWS EC2",
+                        "S3",
+                        "RDS",
+                        "IAM",
+                        "VPC/IGW",
+                        "CloudWatch",
+                        "CloudFormation",
+                        "Azure"
+                      ],
+                      "subtopics": [
+                        "Compute, Storage, DB, Network, Monitoring",
+                        "Internet Gateway (IGW)",
+                        "AWS CloudFormation vs Terraform",
+                        "Multi-cloud fundamentals"
+                      ],
+                      "explanations_en": "Most cloud interviews anchor on 6 building blocks (shown with AWS names + equivalents): **Compute** (`EC2` VMs; Azure VMs / GCP Compute Engine), **Object Storage** (`S3` buckets; Azure Blob / Cloud Storage), **Managed SQL DB** (`RDS`; Azure SQL / Cloud SQL), **Identity** (`IAM` users/roles/policies), **Networking** (`VPC`, public/private subnets, `IGW` Internet Gateway, Security Groups), and **Monitoring** (`CloudWatch` logs/metrics/alarms). **AWS CloudFormation** is AWS's native IaC service (YAML/JSON templates), whereas **Terraform** works across AWS, Azure, and GCP.",
+                      "explanations_ur_hi": "Cloud ke 6 basic building blocks AWS mein ye hain: **Compute** (`EC2` VMs — Azure VMs / GCP Compute), **Storage** (`S3` buckets — Blob / GCS), **Database** (`RDS` — Azure SQL / Cloud SQL), **Identity** (`IAM` roles/policies), **Networking** (`VPC`, subnets, `IGW` Internet Gateway, Security Groups), aur **Monitoring** (`CloudWatch` metrics/logs/alarms). **CloudFormation** AWS ka apna IaC tool hai; **Terraform** AWS, Azure aur GCP sab par chalta hai.",
+                      "practical_examples": {
+                        "en": [
+                          "A classic 3-tier AWS stack puts a Load Balancer in public subnets (routed to an `IGW`), EC2/container apps in private app subnets, `RDS` in private DB subnets, assets in `S3`, and alarms in `CloudWatch`."
+                        ],
+                        "ur_hi": [
+                          "Standard 3-tier AWS setup: Load Balancer public subnet mein (`IGW` se connected), app containers private subnet mein, `RDS` DB private zone mein, files `S3` mein, aur alerts `CloudWatch` mein."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "IGW (Internet Gateway)",
+                          "definition_en": "VPC component connecting public subnets to the public internet.",
+                          "definition_ur_hi": "VPC ka wo gate jo public subnets ko internet se jodta hai."
+                        },
+                        {
+                          "term": "CloudFormation",
+                          "definition_en": "AWS-native declarative IaC tool using YAML/JSON stacks.",
+                          "definition_ur_hi": "AWS ka built-in IaC tool jo YAML/JSON templates se resources banata hai."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S1.1.3.5",
+                        "S3.1.1.1"
+                      ],
+                      "further_learning_topics": [
+                        "Azure Resource Manager (ARM) / Bicep basics",
+                        "AWS CloudTrail audit logs"
+                      ],
+                      "domain_connections": [
+                        "D3 (Terraform)",
+                        "D4 (Portfolio Project #3)"
+                      ]
                     }
                   ]
                 }
@@ -2782,6 +2969,58 @@
                       "domain_connections": [
                         "D4 (Backups & Recovery)"
                       ]
+                    },
+                    {
+                      "id": "S3.3.1.4",
+                      "title_en": "Docker Compose & Docker Networks",
+                      "title_ur_hi": "Docker Compose aur Docker Networks",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 5"
+                      ],
+                      "tools_and_technologies": [
+                        "Docker Compose",
+                        "compose.yaml",
+                        "Docker Bridge Network"
+                      ],
+                      "subtopics": [
+                        "Multi-container local stacks",
+                        "Isolated bridge networks",
+                        "Internal DNS by service name"
+                      ],
+                      "explanations_en": "**Docker Compose** defines and starts multi-container applications (e.g., frontend + backend API + PostgreSQL + Redis) together from one `compose.yaml` file using a single `docker compose up` command. **Docker Networks** connect containers securely: a custom **bridge network** isolates app containers from unrelated projects and provides automatic built-in DNS so the API connects directly to `postgres:5432` by service name instead of fragile IP addresses.",
+                      "explanations_ur_hi": "**Docker Compose** ek hi `compose.yaml` file mein multi-container app (frontend + API + Postgres + Redis) define karke `docker compose up` se ek saath start kar deta hai. **Docker Networks** containers ko safely jodte hain—custom **bridge network** automatic DNS deta hai taake API seedha `postgres:5432` service naam se connect ho jaye, IP yaad rakhne ki zaroorat nahi!",
+                      "practical_examples": {
+                        "en": [
+                          "Every new developer runs `docker compose up -d` to launch the API, Postgres (`pgvector`), and Redis locally in 10 seconds with matching versions."
+                        ],
+                        "ur_hi": [
+                          "Naya developer `docker compose up -d` chala kar 10 second mein API, Postgres (`pgvector`) aur Redis local machine par chala leta hai."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "Bridge Network",
+                          "definition_en": "Default isolated virtual network connecting containers on one Docker host.",
+                          "definition_ur_hi": "Isolated virtual network jo ek machine par containers ko aapas mein jodta hai."
+                        },
+                        {
+                          "term": "`compose.yaml`",
+                          "definition_en": "Declarative YAML file describing services, ports, volumes, and networks together.",
+                          "definition_ur_hi": "YAML file jisme multi-container app ki saari services, volumes aur networks likhe hote hain."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S3.3.1.2",
+                        "S3.3.1.3"
+                      ],
+                      "further_learning_topics": [
+                        "Docker overlay networks",
+                        "Healthcheck-gated `depends_on` in Compose"
+                      ],
+                      "domain_connections": [
+                        "D4 (Portfolio Project #2: Dockerized Web App)"
+                      ]
                     }
                   ]
                 }
@@ -3029,6 +3268,65 @@
                       ],
                       "domain_connections": [
                         "D4 (GitOps app packaging)"
+                      ]
+                    },
+                    {
+                      "id": "S3.4.1.6",
+                      "title_en": "Kubernetes Architecture & Persistent Volumes (PV / PVC)",
+                      "title_ur_hi": "Kubernetes Architecture aur Persistent Volumes (PV / PVC)",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 6"
+                      ],
+                      "tools_and_technologies": [
+                        "API Server",
+                        "etcd",
+                        "Scheduler",
+                        "Controller Manager",
+                        "kubelet",
+                        "kube-proxy",
+                        "PV/PVC"
+                      ],
+                      "subtopics": [
+                        "Control Plane brain",
+                        "Worker Nodes runtime",
+                        "PersistentVolume vs PersistentVolumeClaim"
+                      ],
+                      "explanations_en": "A Kubernetes cluster splits into the **Control Plane** (the brain) and **Worker Nodes** (machines running your Pods). Control Plane components: **API Server** (front door for `kubectl`), **`etcd`** (cluster state database), **Scheduler** (places Pods on nodes), and **Controller Manager** (keeps actual replicas matching desired YAML). Each Worker Node runs **`kubelet`** (starts/monitors Pods), **`kube-proxy`** (service networking), and a container runtime (`containerd`). For durable storage across Pod restarts, a **PersistentVolume (PV)** represents real cloud disk storage and a **PersistentVolumeClaim (PVC)** is a Pod's request for that storage.",
+                      "explanations_ur_hi": "Kubernetes cluster do hisson mein hota hai: **Control Plane** (dimagh) aur **Worker Nodes** (jahan asli Pods chalte hain). Control Plane: **API Server** (`kubectl` ka gate), **`etcd`** (cluster state DB), **Scheduler** (Pod ko node par bhejne wala), **Controller Manager** (replicas maintain rakhne wala). Worker Node par **`kubelet`**, **`kube-proxy`**, aur `containerd` chalte hain. Permanent data ke liye **PV (PersistentVolume)** asli disk hai aur **PVC (PersistentVolumeClaim)** Pod ki storage request hai.",
+                      "practical_examples": {
+                        "en": [
+                          "When you run `kubectl apply`, the API Server writes desired state to `etcd`, the Scheduler picks a Worker Node with free RAM, and that node's `kubelet` starts your container.",
+                          "Managed Kubernetes (EKS, GKE, AKS) runs the Control Plane for you while you manage Worker Nodes and workloads."
+                        ],
+                        "ur_hi": [
+                          "`kubectl apply` karne par API Server `etcd` mein state save karta hai, Scheduler sahi Node chunta hai, aur `kubelet` container start kar deta hai.",
+                          "Managed K8s (EKS, GKE, AKS) mein Control Plane cloud sambhalta hai aur aap sirf workloads/nodes manage karte ho."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "`etcd`",
+                          "definition_en": "Consistent key-value database storing the entire Kubernetes cluster state.",
+                          "definition_ur_hi": "Database jisme poore Kubernetes cluster ki state save hoti hai."
+                        },
+                        {
+                          "term": "PVC",
+                          "definition_en": "PersistentVolumeClaim — a request for durable storage bound to a real PersistentVolume.",
+                          "definition_ur_hi": "Pod ki permanent disk maangne ki request jo PV se judti hai."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S3.4.1.1",
+                        "S3.3.1.3"
+                      ],
+                      "further_learning_topics": [
+                        "StorageClasses for dynamic volume provisioning",
+                        "Control plane backup (`etcd` snapshots)"
+                      ],
+                      "domain_connections": [
+                        "D2 (CAP/CP for etcd)",
+                        "D4 (Portfolio Project #1)"
                       ]
                     }
                   ]
@@ -3760,6 +4058,74 @@
                       ],
                       "domain_connections": [
                         "D5 (Ransomware Recovery)"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "M4.5",
+              "title_en": "Hands-On DevOps Portfolio Projects (Ref 8 Slide 9)",
+              "title_ur_hi": "4 Practical DevOps Portfolio Projects (Ref 8 Slide 9)",
+              "chapters": [
+                {
+                  "id": "C4.2.3",
+                  "title_en": "Building Job-Ready Proof of Skills",
+                  "title_ur_hi": "Job ke Liye Real-World Projects",
+                  "sections": [
+                    {
+                      "id": "S4.5.1.1",
+                      "title_en": "4 DevOps Engineering Portfolio Projects",
+                      "title_ur_hi": "4 DevOps Engineering Portfolio Projects",
+                      "priority": "Essential",
+                      "source_refs": [
+                        "Ref8 Slide 9"
+                      ],
+                      "tools_and_technologies": [
+                        "Docker",
+                        "Docker Compose",
+                        "Kubernetes",
+                        "Terraform",
+                        "AWS (EC2, S3, RDS, VPC, IAM, CloudWatch)",
+                        "Jenkins",
+                        "Git"
+                      ],
+                      "subtopics": [
+                        "Kubernetes Deployment Project",
+                        "Dockerized Web Application",
+                        "AWS Infrastructure via Terraform",
+                        "Automated Jenkins CI/CD Pipeline"
+                      ],
+                      "explanations_en": "Theory alone rarely lands a DevOps role—Recruiters look for hands-on projects proving you can ship, secure, and monitor real systems. Ref 8 Slide 9 outlines **4 core portfolio projects**:\n1. **Kubernetes Deployment Project:** YAML manifests, deployment strategies (rolling update & rollback), Services & Ingress, scaling & auto-healing, monitoring & logging, and security best practices.\n2. **Dockerized Web Application:** Containerization with Docker, Dockerfile best practices, multi-container setup via Docker Compose, pushing to a container registry, security & vulnerability scanning, and monitoring & logging.\n3. **Complete AWS Infrastructure using Terraform:** VPC/Subnets/IGW design, Terraform IaC, provisioning EC2/S3/RDS, IAM & Security Groups, CloudWatch monitoring, and Auto Scaling / High Availability.\n4. **Automated CI/CD Pipeline using Jenkins:** CI/CD pipeline design, Jenkins setup & configuration, Git integration, build & test automation, and deployment strategies. *(Note: the 6th sub-item pill on Project #4 in Ref 8 was obscured by the Facebook caption overlay and is intentionally not guessed.)*",
+                      "explanations_ur_hi": "Sirf theory se DevOps job milna mushkil hai—4 practical portfolio projects aapki real skills prove karte hain (Ref 8 Slide 9):\n1. **Kubernetes Deployment Project:** YAML manifests, rolling update & rollback, Services & Ingress, scaling & auto-healing, monitoring/logging, aur security best practices.\n2. **Dockerized Web Application:** Docker containerization, best-practice Dockerfile, Docker Compose multi-container setup, container registry push, vulnerability scanning, aur monitoring/logging.\n3. **Complete AWS Infrastructure (Terraform):** VPC/Subnets/IGW design, Terraform IaC, EC2/S3/RDS provisioning, IAM & Security Groups, CloudWatch monitoring, aur Auto Scaling / High Availability.\n4. **Automated CI/CD Pipeline (Jenkins):** pipeline design, Jenkins setup, Git integration, build/test automation, aur deployment strategies. *(Note: Project #4 ka 6th pill item caption ke neeche chhupa tha, isliye guess nahi kiya gaya.)*",
+                      "practical_examples": {
+                        "en": [
+                          "Combine Projects 2 + 3 + 4 into one flagship GitHub repo: a Docker Compose web app pushed by a CI/CD pipeline onto Terraform-managed AWS infrastructure with CloudWatch alarms and a clean README architecture summary."
+                        ],
+                        "ur_hi": [
+                          "Projects 2 + 3 + 4 ko ek flagship GitHub repo mein jod dein: Dockerized app jo CI/CD pipeline se Terraform-managed AWS setup par deploy ho aur CloudWatch alarms active hon."
+                        ]
+                      },
+                      "key_terminology": [
+                        {
+                          "term": "Portfolio Project",
+                          "definition_en": "A documented end-to-end repository proving real hands-on engineering skills.",
+                          "definition_ur_hi": "Documented real project repo jo interviews mein aapki practical skill prove karta hai."
+                        }
+                      ],
+                      "prerequisites": [
+                        "S3.1.1.3",
+                        "S3.1.2.2",
+                        "S3.3.1.4",
+                        "S3.4.1.6",
+                        "S4.1.1.1"
+                      ],
+                      "further_learning_topics": [
+                        "Swap Jenkins for GitHub Actions to compare both CI/CD ecosystems"
+                      ],
+                      "domain_connections": [
+                        "Integrates D1, D2, D3, D4, and D5 into shippable proof of work"
                       ]
                     }
                   ]

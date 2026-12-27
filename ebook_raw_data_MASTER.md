@@ -1,6 +1,6 @@
-# EBOOK RAW DATA — COMPLETE MASTER FILE (v2.0.0)
+# EBOOK RAW DATA — COMPLETE MASTER FILE (v2.1.0)
 
-> Single consolidated Markdown file containing the entire bilingual Phase 1 ebook dataset, 7-URL source audit, curriculum/schema spec, and 1-to-1 coverage checklist. Ready to upload, paste, or share into another chat session for Phase 2 (Graphical Ebook Creation).
+> Single consolidated Markdown file containing the entire bilingual Phase 1 ebook dataset, 8-URL source audit, curriculum/schema spec, and 1-to-1 coverage checklist. Ready to upload, paste, or share into another chat session for Phase 2 (Graphical Ebook Creation).
 
 
 ---
@@ -10,11 +10,11 @@
 # Modern Software, Cloud, DevOps, Cybersecurity, System Design & AI/LLM Engineering — Structured Raw Curriculum
 ## Modern Software, Cloud, DevOps, Cybersecurity, System Design aur AI/LLM Engineering — Structured Raw Curriculum
 
-- **Version:** `2.0.0`
+- **Version:** `2.1.0`
 - **Phase:** Phase 1 — Structured Educational Content Collection (No covers, graphics, layouts, or PDFs)
 - **Structure:** `Domain -> Learning Path -> Module -> Chapter -> Section`
-- **Totals:** 8 Domains, 15 Learning Paths, 32 Modules, 34 Chapters, 100 Sections (90 Essential, 10 Optional Advanced)
-- **Verified References:** 145 / 145 items across 6 accessible reels (`Ref1` 8, `Ref3` 10, `Ref4` 50, `Ref5` 50, `Ref6` 12, `Ref7` 15). **Inaccessible:** `Ref2` (`https://www.facebook.com/share/p/1CqRinZxBC/`) — hard Facebook login wall; no content invented; awaiting screenshots/video/transcript.
+- **Totals:** 8 Domains, 15 Learning Paths, 33 Modules, 35 Chapters, 106 Sections (96 Essential, 10 Optional Advanced)
+- **Verified References:** 7 accessible reels (`Ref1` 8, `Ref3` 10, `Ref4` 50, `Ref5` 50, `Ref6` 12, `Ref7` 15, `Ref8` 8 roadmap slides + 4 portfolio projects). **Inaccessible:** `Ref2` (`https://www.facebook.com/share/p/1CqRinZxBC/`) — hard Facebook login wall; no content invented; awaiting screenshots/video/transcript.
 
 ### Verified Technical Standards (2025–2026)
 
@@ -32,9 +32,9 @@
     - **M1.1 — How Software, Data, APIs & Git Work**
       - **C1.1.1 — From Code to Web Applications**: S1.1.1.1 (Essential), S1.1.1.2 (Essential)
     - **M1.2 — Linux & Operating System Essentials**
-      - **C1.1.2 — Processes, Permissions, Services, Scripting & Scheduling**: S1.1.2.1 (Essential), S1.1.2.2 (Essential), S1.1.2.3 (Essential), S1.1.2.4 (Essential), S1.1.2.5 (Essential)
+      - **C1.1.2 — Processes, Permissions, Services, Scripting & Scheduling**: S1.1.2.1 (Essential), S1.1.2.2 (Essential), S1.1.2.3 (Essential), S1.1.2.4 (Essential), S1.1.2.5 (Essential), S1.1.2.6 (Essential)
     - **M1.3 — Computer Networking Essentials**
-      - **C1.1.3 — How Machines Find & Talk to Each Other**: S1.1.3.1 (Essential), S1.1.3.2 (Essential), S1.1.3.3 (Essential), S1.1.3.4 (Essential)
+      - **C1.1.3 — How Machines Find & Talk to Each Other**: S1.1.3.1 (Essential), S1.1.3.2 (Essential), S1.1.3.3 (Essential), S1.1.3.4 (Essential), S1.1.3.5 (Essential)
   - **LP1.2 — Object-Oriented Programming & Clean Design**
     - **M1.4 — The 10 Core OOP Concepts (Ref 3)**
       - **C1.2.1 — Blueprints, Setup & Data Protection**: S1.2.1.1 (Essential), S1.2.1.2 (Essential), S1.2.1.3 (Essential), S1.2.1.4 (Essential)
@@ -59,14 +59,14 @@
 - **D3 — Cloud Computing & Infrastructure** *(Persona: Cloud Infrastructure Architect)*
   - **LP3.1 — Cloud Fundamentals & Infrastructure as Code**
     - **M3.1 — Cloud Service & Security Models**
-      - **C3.1.1 — How Modern Cloud Platforms Work**: S3.1.1.1 (Essential), S3.1.1.2 (Essential)
+      - **C3.1.1 — How Modern Cloud Platforms Work**: S3.1.1.1 (Essential), S3.1.1.2 (Essential), S3.1.1.3 (Essential)
     - **M3.2 — Infrastructure as Code & Config Management**
       - **C3.1.2 — Repeatable, Versioned Infrastructure**: S3.1.2.1 (Essential), S3.1.2.2 (Essential), S3.1.2.3 (Essential)
   - **LP3.2 — Containers & Kubernetes Orchestration**
     - **M3.3 — Docker Fundamentals (Ref 5: 21–24)**
-      - **C3.2.1 — Packaging Applications Consistently**: S3.3.1.1 (Essential), S3.3.1.2 (Essential), S3.3.1.3 (Essential)
+      - **C3.2.1 — Packaging Applications Consistently**: S3.3.1.1 (Essential), S3.3.1.2 (Essential), S3.3.1.3 (Essential), S3.3.1.4 (Essential)
     - **M3.4 — Kubernetes Core (Ref 5: 25–30 + Optional Helm/Namespaces)**
-      - **C3.2.2 — Orchestrating Containers at Scale**: S3.4.1.1 (Essential), S3.4.1.2 (Essential), S3.4.1.3 (Essential), S3.4.1.4 (Essential), S3.4.1.5 (Optional Advanced)
+      - **C3.2.2 — Orchestrating Containers at Scale**: S3.4.1.1 (Essential), S3.4.1.2 (Essential), S3.4.1.3 (Essential), S3.4.1.4 (Essential), S3.4.1.5 (Optional Advanced), S3.4.1.6 (Essential)
 - **D4 — DevOps Engineering & Site Reliability (SRE)** *(Persona: Staff DevOps & SRE Lead)*
   - **LP4.1 — Delivery Culture, Pipelines & Safe Releases**
     - **M4.1 — DevOps Foundations & Metrics (Ref 5: 01–05, 08–10)**
@@ -78,6 +78,8 @@
       - **C4.2.1 — Knowing When & Why Systems Break**: S4.3.1.1 (Essential), S4.3.1.2 (Essential), S4.3.1.3 (Essential), S4.3.1.4 (Essential)
     - **M4.4 — Pipeline Security & Disaster Recovery (Ref 5: 40, 48–50)**
       - **C4.2.2 — Securing Pipelines & Surviving Disasters**: S4.4.1.1 (Essential), S4.4.1.2 (Essential)
+    - **M4.5 — Hands-On DevOps Portfolio Projects (Ref 8 Slide 9)**
+      - **C4.2.3 — Building Job-Ready Proof of Skills**: S4.5.1.1 (Essential)
 - **D5 — Cybersecurity Engineering** *(Persona: Principal Cybersecurity & AppSec Engineer)*
   - **LP5.1 — Security Foundations, Cryptography & Web/Network Defense**
     - **M5.1 — Security Foundations & Cryptography (Ref 4: 01–10)**
@@ -335,17 +337,17 @@ Linux har file aur folder par teen rights control karta hai: read (`r=4`), write
 ##### S1.1.2.4 — Bash Scripting Basics / Bash Scripting ki Basic Samajh
 
 - **Priority:** `Essential`
-- **Source Refs:** `Ref5 #14`
+- **Source Refs:** `Ref5 #14`, `Ref8 Slide 4`
 - **Tools & Technologies:** Bash, ShellCheck
-- **Subtopics:** Shebang; Exit Codes; Fail-fast (`set -e`); Safe Quoting
+- **Subtopics:** Shebang; Variables, Functions, Loops & Conditionals; File & Error Handling; Exit Codes; Fail-fast (`set -e`); Safe Quoting
 
 **Explanation — Version A (Simple English)**
 
-A Bash script bundles shell commands into a reusable file to automate repetitive tasks like backups, log cleanup, and environment checks. Reliable production scripts start with `#!/usr/bin/env bash`, enable `set -euo pipefail` so failures stop immediately instead of continuing silently, quote variables (`"$path"`) to prevent space-related bugs, and check exit codes (`0` means success, non-zero means failure).
+A Bash script bundles shell commands into a reusable file to automate repetitive tasks like backups, log cleanup, and environment checks. Core building blocks include **variables, functions, loops, conditionals (`if`/`elif`), and file/error handling** (Ref 8 Slide 4). Reliable production scripts start with `#!/usr/bin/env bash`, enable `set -euo pipefail` so failures stop immediately instead of continuing silently, quote variables (`"$path"`) to prevent space-related bugs, and check exit codes (`0` means success, non-zero means failure).
 
 **Explanation — Version B (Roman Urdu)**
 
-Bash script ek file hai jisme Linux commands likh kar roz ke repeat kaam (backups, checks) automate karte hain. Safe scripts `#!/usr/bin/env bash` aur `set -euo pipefail` se shuru hoti hain taake error aate hi ruk jayein, variables quotes mein (`"$path"`) rakhti hain, aur exit codes (`0` = kamyab, non-zero = error) check karti hain.
+Bash script ek file hai jisme Linux commands likh kar roz ke repeat kaam (backups, checks) automate karte hain. Core building blocks hain: **variables, functions, loops, conditions (`if`/`elif`), aur file/error handling** (Ref 8 Slide 4). Safe scripts `#!/usr/bin/env bash` aur `set -euo pipefail` se shuru hoti hain taake error aate hi ruk jayein, variables quotes mein (`"$path"`) rakhti hain, aur exit codes (`0` = kamyab, non-zero = error) check karti hain.
 
 **Practical Examples (English)**
 
@@ -373,7 +375,7 @@ Bash script ek file hai jisme Linux commands likh kar roz ke repeat kaam (backup
 ##### S1.1.2.5 — Cron Jobs (Time-Based Task Scheduling) / Cron Jobs (Time Par Chalne Wale Kaam)
 
 - **Priority:** `Essential`
-- **Source Refs:** `Ref5 #20`
+- **Source Refs:** `Ref5 #20`, `Ref8 Slide 1`
 - **Tools & Technologies:** cron, crontab, flock
 - **Subtopics:** 5-field Cron Syntax; Logging Output; Preventing Overlapping Runs
 
@@ -405,6 +407,44 @@ Cron scripts ko fix time par automatically chalata hai (minute, ghanta, din, mah
 - **Prerequisites:** S1.1.2.4
 - **Further Learning Topics:** Kubernetes CronJobs, systemd timers, Workflow orchestrators (Airflow, Temporal)
 - **Domain Connections:** D4 (Automated Backups & Maintenance)
+
+---
+
+##### S1.1.2.6 — Linux Filesystem Hierarchy, Users/Groups & Package Management / Linux Filesystem Hierarchy, Users/Groups aur Package Management
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 1`
+- **Tools & Technologies:** Linux, apt, dnf/yum, useradd, usermod, sudo
+- **Subtopics:** Key directories (`/etc`, `/var`, `/home`, `/usr`, `/tmp`, `/proc`); Managing users, groups & `sudo`; Installing & updating packages safely
+
+**Explanation — Version A (Simple English)**
+
+Linux organizes every file under one root directory (`/`): `/etc` holds system configs, `/var` stores logs and variable data (`/var/log`), `/home` holds user folders, `/usr` stores installed programs, `/tmp` stores temporary files, and `/proc` exposes live kernel/process info. **Users and groups** isolate workloads—create dedicated service users instead of running apps as `root` and grant limited `sudo` privileges. **Package managers** (`apt` on Ubuntu/Debian, `dnf`/`yum` on RHEL/Fedora) install, verify, and patch software cleanly.
+
+**Explanation — Version B (Roman Urdu)**
+
+Linux mein har file ek root folder (`/`) ke neeche hoti hai: `/etc` mein configs, `/var` mein logs (`/var/log`), `/home` mein user files, `/usr` mein programs, `/tmp` mein temporary files, aur `/proc` mein live process info hoti hai. **Users aur groups** apps ko alag rakhte hain—apps `root` ke bajaye dedicated user se chalayein aur limited `sudo` dein. **Package managers** (`apt`, `dnf`/`yum`) software safely install aur update karte hain.
+
+**Practical Examples (English)**
+
+- Debugging an Nginx error starts by checking config in `/etc/nginx/` and logs in `/var/log/nginx/error.log`.
+- Installing a tool on Ubuntu with `sudo apt update && sudo apt install -y curl jq` pulls verified signed packages automatically.
+
+**Practical Examples (Roman Urdu)**
+
+- Nginx error debug karne ke liye `/etc/nginx/` mein config aur `/var/log/nginx/error.log` mein logs check kiye jate hain.
+- Ubuntu par `sudo apt update && sudo apt install -y curl jq` verified packages cleanly install kar deta hai.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **Package Manager** | Tool that downloads, installs, tracks, and updates signed OS software packages. | Tool jo OS software packages ko safely install aur update karta hai. |
+| **sudo** | Command allowing authorized users to run specific admin actions safely without logging in as root. | Authorized user ko zaroori admin command chalane ki permission dene wali command. |
+
+- **Prerequisites:** S1.1.2.1, S1.1.2.2
+- **Further Learning Topics:** Disk usage checks (`df -h`, `du -sh`), Symbolic links (`ln -s`)
+- **Domain Connections:** D3 (Dockerfile `apt-get` optimization), D5 (Least Privilege & Patch Management)
 
 ---
 
@@ -561,6 +601,44 @@ SSH remote Linux servers ko securely (encrypted tunnel se) control karne ka stan
 - **Prerequisites:** S1.1.2.2, S1.1.3.2
 - **Further Learning Topics:** SSH bastion hosts / jump boxes, Short-lived SSH certificates
 - **Domain Connections:** D3 (Ansible Automation), D5 (Asymmetric Cryptography & Zero Trust)
+
+---
+
+##### S1.1.3.5 — OSI & TCP/IP Models, IP Addressing, Subnetting (CIDR), DHCP & Common Ports / OSI aur TCP/IP Model, IP Addressing, Subnetting (CIDR), DHCP aur Common Ports
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 2`
+- **Tools & Technologies:** IPv4/IPv6, CIDR, DHCP, TCP/UDP Ports
+- **Subtopics:** 7-layer OSI vs 4-layer TCP/IP; Public vs Private IPs; CIDR Subnetting (`/24`, `/16`); DHCP auto-IP assignment; Essential network ports
+
+**Explanation — Version A (Simple English)**
+
+The **OSI Model** divides networking into 7 learning layers (Physical → Data Link → Network → Transport → Session → Presentation → Application), while the real internet runs on the simpler 4-layer **TCP/IP Model** (Network Access, Internet/IP, Transport TCP/UDP, Application HTTP/DNS). **IP addresses** identify machines; **Subnetting with CIDR** (e.g., `10.0.0.0/16` split into `/24` subnets of ~256 addresses) carves networks into clean isolated zones (like AWS VPCs). **DHCP** automatically hands IP addresses, gateway, and DNS settings to devices joining a network. Memorize essential **ports**: `22` (SSH), `53` (DNS), `80` (HTTP), `443` (HTTPS), `3306` (MySQL), `5432` (PostgreSQL), `6379` (Redis).
+
+**Explanation — Version B (Roman Urdu)**
+
+**OSI Model** networking ko 7 layers mein samjhata hai (Physical → Data Link → Network → Transport → Session → Presentation → Application); asli internet 4-layer **TCP/IP Model** par chalta hai (Network Access, Internet/IP, Transport TCP/UDP, Application). **Subnetting (CIDR)** (jaise `10.0.0.0/16` ko chhote `/24` subnets mein todna) VPCs aur office networks ko alag zones mein baantta hai. **DHCP** network join karne wale device ko auto IP aur DNS deta hai. Zaroori **ports** yaad rakhein: `22` (SSH), `53` (DNS), `80` (HTTP), `443` (HTTPS), `3306` (MySQL), `5432` (PostgreSQL), `6379` (Redis).
+
+**Practical Examples (English)**
+
+- In an AWS VPC `10.0.0.0/16` (65,536 IPs), you carve `10.0.1.0/24` for a public load-balancer subnet and `10.0.2.0/24` for a private database subnet.
+- Knowing port `5432` (PostgreSQL) immediately tells you to block it on public firewall rules while keeping port `443` (HTTPS) open.
+
+**Practical Examples (Roman Urdu)**
+
+- AWS VPC `10.0.0.0/16` ko `10.0.1.0/24` (public LB) aur `10.0.2.0/24` (private DB) subnets mein divide kiya jata hai.
+- Port `5432` (Postgres) public firewall par band aur `443` (HTTPS) khula rakha jata hai.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **CIDR** | Classless Inter-Domain Routing — notation like `/24` defining subnet size and IP range. | `/24` ya `/16` jaisi notation jo subnet ka size aur IP range batati hai. |
+| **DHCP** | Dynamic Host Configuration Protocol — automatically assigns IP, subnet mask, gateway, and DNS. | Protocol jo naye device ko auto IP address aur network settings deta hai. |
+
+- **Prerequisites:** S1.1.3.1, S1.1.3.2
+- **Further Learning Topics:** NAT Gateways & private-to-internet routing, IPv6 addressing basics
+- **Domain Connections:** D3 (AWS VPC & Subnets), D5 (Firewalls & Network Segmentation)
 
 ---
 
@@ -1705,6 +1783,42 @@ Cloud security 2 hisson mein banti hai: **cloud provider** **hardware, data cent
 
 ---
 
+##### S3.1.1.3 — Core AWS Services Primer & CloudFormation (with Azure/GCP Equivalents) / Core AWS Services aur CloudFormation (Azure/GCP Equivalents ke Saath)
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 7`
+- **Tools & Technologies:** AWS EC2, S3, RDS, IAM, VPC/IGW, CloudWatch, CloudFormation, Azure
+- **Subtopics:** Compute, Storage, DB, Network, Monitoring; Internet Gateway (IGW); AWS CloudFormation vs Terraform; Multi-cloud fundamentals
+
+**Explanation — Version A (Simple English)**
+
+Most cloud interviews anchor on 6 building blocks (shown with AWS names + equivalents): **Compute** (`EC2` VMs; Azure VMs / GCP Compute Engine), **Object Storage** (`S3` buckets; Azure Blob / Cloud Storage), **Managed SQL DB** (`RDS`; Azure SQL / Cloud SQL), **Identity** (`IAM` users/roles/policies), **Networking** (`VPC`, public/private subnets, `IGW` Internet Gateway, Security Groups), and **Monitoring** (`CloudWatch` logs/metrics/alarms). **AWS CloudFormation** is AWS's native IaC service (YAML/JSON templates), whereas **Terraform** works across AWS, Azure, and GCP.
+
+**Explanation — Version B (Roman Urdu)**
+
+Cloud ke 6 basic building blocks AWS mein ye hain: **Compute** (`EC2` VMs — Azure VMs / GCP Compute), **Storage** (`S3` buckets — Blob / GCS), **Database** (`RDS` — Azure SQL / Cloud SQL), **Identity** (`IAM` roles/policies), **Networking** (`VPC`, subnets, `IGW` Internet Gateway, Security Groups), aur **Monitoring** (`CloudWatch` metrics/logs/alarms). **CloudFormation** AWS ka apna IaC tool hai; **Terraform** AWS, Azure aur GCP sab par chalta hai.
+
+**Practical Examples (English)**
+
+- A classic 3-tier AWS stack puts a Load Balancer in public subnets (routed to an `IGW`), EC2/container apps in private app subnets, `RDS` in private DB subnets, assets in `S3`, and alarms in `CloudWatch`.
+
+**Practical Examples (Roman Urdu)**
+
+- Standard 3-tier AWS setup: Load Balancer public subnet mein (`IGW` se connected), app containers private subnet mein, `RDS` DB private zone mein, files `S3` mein, aur alerts `CloudWatch` mein.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **IGW (Internet Gateway)** | VPC component connecting public subnets to the public internet. | VPC ka wo gate jo public subnets ko internet se jodta hai. |
+| **CloudFormation** | AWS-native declarative IaC tool using YAML/JSON stacks. | AWS ka built-in IaC tool jo YAML/JSON templates se resources banata hai. |
+
+- **Prerequisites:** S1.1.3.5, S3.1.1.1
+- **Further Learning Topics:** Azure Resource Manager (ARM) / Bicep basics, AWS CloudTrail audit logs
+- **Domain Connections:** D3 (Terraform), D4 (Portfolio Project #3)
+
+---
+
 ### M3.2 — Infrastructure as Code & Config Management / Infrastructure as Code (IaC) aur Config Management
 
 #### C3.1.2 — Repeatable, Versioned Infrastructure / Code se Repeat Hone Wala Infrastructure
@@ -1929,6 +2043,42 @@ Containers temporary hote hain—delete hone par andar ka data ud jata hai. **Do
 
 ---
 
+##### S3.3.1.4 — Docker Compose & Docker Networks / Docker Compose aur Docker Networks
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 5`
+- **Tools & Technologies:** Docker Compose, compose.yaml, Docker Bridge Network
+- **Subtopics:** Multi-container local stacks; Isolated bridge networks; Internal DNS by service name
+
+**Explanation — Version A (Simple English)**
+
+**Docker Compose** defines and starts multi-container applications (e.g., frontend + backend API + PostgreSQL + Redis) together from one `compose.yaml` file using a single `docker compose up` command. **Docker Networks** connect containers securely: a custom **bridge network** isolates app containers from unrelated projects and provides automatic built-in DNS so the API connects directly to `postgres:5432` by service name instead of fragile IP addresses.
+
+**Explanation — Version B (Roman Urdu)**
+
+**Docker Compose** ek hi `compose.yaml` file mein multi-container app (frontend + API + Postgres + Redis) define karke `docker compose up` se ek saath start kar deta hai. **Docker Networks** containers ko safely jodte hain—custom **bridge network** automatic DNS deta hai taake API seedha `postgres:5432` service naam se connect ho jaye, IP yaad rakhne ki zaroorat nahi!
+
+**Practical Examples (English)**
+
+- Every new developer runs `docker compose up -d` to launch the API, Postgres (`pgvector`), and Redis locally in 10 seconds with matching versions.
+
+**Practical Examples (Roman Urdu)**
+
+- Naya developer `docker compose up -d` chala kar 10 second mein API, Postgres (`pgvector`) aur Redis local machine par chala leta hai.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **Bridge Network** | Default isolated virtual network connecting containers on one Docker host. | Isolated virtual network jo ek machine par containers ko aapas mein jodta hai. |
+| **`compose.yaml`** | Declarative YAML file describing services, ports, volumes, and networks together. | YAML file jisme multi-container app ki saari services, volumes aur networks likhe hote hain. |
+
+- **Prerequisites:** S3.3.1.2, S3.3.1.3
+- **Further Learning Topics:** Docker overlay networks, Healthcheck-gated `depends_on` in Compose
+- **Domain Connections:** D4 (Portfolio Project #2: Dockerized Web App)
+
+---
+
 ### M3.4 — Kubernetes Core (Ref 5: 25–30 + Optional Helm/Namespaces) / Kubernetes Core (Ref 5: 25–30 + Optional Helm/Namespaces)
 
 #### C3.2.2 — Orchestrating Containers at Scale / Containers ko Scale par Manage Karna
@@ -2105,6 +2255,44 @@ Pods ke IPs badalte rehte hain, isliye **Service** ek stable DNS naam, IP aur in
 - **Prerequisites:** S3.4.1.1, S3.4.1.2
 - **Further Learning Topics:** Kustomize overlays vs Helm charts
 - **Domain Connections:** D4 (GitOps app packaging)
+
+---
+
+##### S3.4.1.6 — Kubernetes Architecture & Persistent Volumes (PV / PVC) / Kubernetes Architecture aur Persistent Volumes (PV / PVC)
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 6`
+- **Tools & Technologies:** API Server, etcd, Scheduler, Controller Manager, kubelet, kube-proxy, PV/PVC
+- **Subtopics:** Control Plane brain; Worker Nodes runtime; PersistentVolume vs PersistentVolumeClaim
+
+**Explanation — Version A (Simple English)**
+
+A Kubernetes cluster splits into the **Control Plane** (the brain) and **Worker Nodes** (machines running your Pods). Control Plane components: **API Server** (front door for `kubectl`), **`etcd`** (cluster state database), **Scheduler** (places Pods on nodes), and **Controller Manager** (keeps actual replicas matching desired YAML). Each Worker Node runs **`kubelet`** (starts/monitors Pods), **`kube-proxy`** (service networking), and a container runtime (`containerd`). For durable storage across Pod restarts, a **PersistentVolume (PV)** represents real cloud disk storage and a **PersistentVolumeClaim (PVC)** is a Pod's request for that storage.
+
+**Explanation — Version B (Roman Urdu)**
+
+Kubernetes cluster do hisson mein hota hai: **Control Plane** (dimagh) aur **Worker Nodes** (jahan asli Pods chalte hain). Control Plane: **API Server** (`kubectl` ka gate), **`etcd`** (cluster state DB), **Scheduler** (Pod ko node par bhejne wala), **Controller Manager** (replicas maintain rakhne wala). Worker Node par **`kubelet`**, **`kube-proxy`**, aur `containerd` chalte hain. Permanent data ke liye **PV (PersistentVolume)** asli disk hai aur **PVC (PersistentVolumeClaim)** Pod ki storage request hai.
+
+**Practical Examples (English)**
+
+- When you run `kubectl apply`, the API Server writes desired state to `etcd`, the Scheduler picks a Worker Node with free RAM, and that node's `kubelet` starts your container.
+- Managed Kubernetes (EKS, GKE, AKS) runs the Control Plane for you while you manage Worker Nodes and workloads.
+
+**Practical Examples (Roman Urdu)**
+
+- `kubectl apply` karne par API Server `etcd` mein state save karta hai, Scheduler sahi Node chunta hai, aur `kubelet` container start kar deta hai.
+- Managed K8s (EKS, GKE, AKS) mein Control Plane cloud sambhalta hai aur aap sirf workloads/nodes manage karte ho.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **`etcd`** | Consistent key-value database storing the entire Kubernetes cluster state. | Database jisme poore Kubernetes cluster ki state save hoti hai. |
+| **PVC** | PersistentVolumeClaim — a request for durable storage bound to a real PersistentVolume. | Pod ki permanent disk maangne ki request jo PV se judti hai. |
+
+- **Prerequisites:** S3.4.1.1, S3.3.1.3
+- **Further Learning Topics:** StorageClasses for dynamic volume provisioning, Control plane backup (`etcd` snapshots)
+- **Domain Connections:** D2 (CAP/CP for etcd), D4 (Portfolio Project #1)
 
 ---
 
@@ -2595,6 +2783,53 @@ Ref 5 #50 aur Ref 4 #50 ka golden rule: **'Restore test karein aur RPO/RTO targe
 - **Prerequisites:** S2.1.2.3, S3.3.1.3
 - **Further Learning Topics:** Game-day disaster recovery drills
 - **Domain Connections:** D5 (Ransomware Recovery)
+
+---
+
+### M4.5 — Hands-On DevOps Portfolio Projects (Ref 8 Slide 9) / 4 Practical DevOps Portfolio Projects (Ref 8 Slide 9)
+
+#### C4.2.3 — Building Job-Ready Proof of Skills / Job ke Liye Real-World Projects
+
+##### S4.5.1.1 — 4 DevOps Engineering Portfolio Projects / 4 DevOps Engineering Portfolio Projects
+
+- **Priority:** `Essential`
+- **Source Refs:** `Ref8 Slide 9`
+- **Tools & Technologies:** Docker, Docker Compose, Kubernetes, Terraform, AWS (EC2, S3, RDS, VPC, IAM, CloudWatch), Jenkins, Git
+- **Subtopics:** Kubernetes Deployment Project; Dockerized Web Application; AWS Infrastructure via Terraform; Automated Jenkins CI/CD Pipeline
+
+**Explanation — Version A (Simple English)**
+
+Theory alone rarely lands a DevOps role—Recruiters look for hands-on projects proving you can ship, secure, and monitor real systems. Ref 8 Slide 9 outlines **4 core portfolio projects**:
+1. **Kubernetes Deployment Project:** YAML manifests, deployment strategies (rolling update & rollback), Services & Ingress, scaling & auto-healing, monitoring & logging, and security best practices.
+2. **Dockerized Web Application:** Containerization with Docker, Dockerfile best practices, multi-container setup via Docker Compose, pushing to a container registry, security & vulnerability scanning, and monitoring & logging.
+3. **Complete AWS Infrastructure using Terraform:** VPC/Subnets/IGW design, Terraform IaC, provisioning EC2/S3/RDS, IAM & Security Groups, CloudWatch monitoring, and Auto Scaling / High Availability.
+4. **Automated CI/CD Pipeline using Jenkins:** CI/CD pipeline design, Jenkins setup & configuration, Git integration, build & test automation, and deployment strategies. *(Note: the 6th sub-item pill on Project #4 in Ref 8 was obscured by the Facebook caption overlay and is intentionally not guessed.)*
+
+**Explanation — Version B (Roman Urdu)**
+
+Sirf theory se DevOps job milna mushkil hai—4 practical portfolio projects aapki real skills prove karte hain (Ref 8 Slide 9):
+1. **Kubernetes Deployment Project:** YAML manifests, rolling update & rollback, Services & Ingress, scaling & auto-healing, monitoring/logging, aur security best practices.
+2. **Dockerized Web Application:** Docker containerization, best-practice Dockerfile, Docker Compose multi-container setup, container registry push, vulnerability scanning, aur monitoring/logging.
+3. **Complete AWS Infrastructure (Terraform):** VPC/Subnets/IGW design, Terraform IaC, EC2/S3/RDS provisioning, IAM & Security Groups, CloudWatch monitoring, aur Auto Scaling / High Availability.
+4. **Automated CI/CD Pipeline (Jenkins):** pipeline design, Jenkins setup, Git integration, build/test automation, aur deployment strategies. *(Note: Project #4 ka 6th pill item caption ke neeche chhupa tha, isliye guess nahi kiya gaya.)*
+
+**Practical Examples (English)**
+
+- Combine Projects 2 + 3 + 4 into one flagship GitHub repo: a Docker Compose web app pushed by a CI/CD pipeline onto Terraform-managed AWS infrastructure with CloudWatch alarms and a clean README architecture summary.
+
+**Practical Examples (Roman Urdu)**
+
+- Projects 2 + 3 + 4 ko ek flagship GitHub repo mein jod dein: Dockerized app jo CI/CD pipeline se Terraform-managed AWS setup par deploy ho aur CloudWatch alarms active hon.
+
+**Key Terminology**
+
+| Term | English Definition | Roman Urdu Definition |
+|---|---|---|
+| **Portfolio Project** | A documented end-to-end repository proving real hands-on engineering skills. | Documented real project repo jo interviews mein aapki practical skill prove karta hai. |
+
+- **Prerequisites:** S3.1.1.3, S3.1.2.2, S3.3.1.4, S3.4.1.6, S4.1.1.1
+- **Further Learning Topics:** Swap Jenkins for GitHub Actions to compare both CI/CD ecosystems
+- **Domain Connections:** Integrates D1, D2, D3, D4, and D5 into shippable proof of work
 
 ---
 
@@ -3983,7 +4218,7 @@ Ek user message (*'Order #441 ka refund kahan hai?'*) ko D1 se D7 tak trace kare
 
 ---
 
-# Part 2: Source Audit & Gap Analysis (7 Facebook URLs)
+# Part 2: Source Audit & Gap Analysis (8 Facebook URLs)
 
 # Reference Material Analysis & Source Audit (7 Facebook URLs)
 
@@ -4112,6 +4347,34 @@ Ek user message (*'Order #441 ka refund kahan hai?'*) ko D1 se D7 tak trace kare
   - *Survive failure:* `13 Circuit breaker` ("a dependency is down"), `14 Health checks` ("is that server alive?"), `15 Failover` ("the primary just died")
 - **Key Insight Captured From Reel Caption:** *"Naming the pattern is the easy half. Strong candidates also say what it costs. Caching? Stale data. Replication? Lag."* — Every System Design section explicitly includes **Trade-offs & Costs**!
 - **Missing Prerequisites & Related Gaps Added:** Client-Server, Monolith vs Microservices, SQL vs NoSQL, Horizontal vs Vertical Scaling, Reverse Proxy (Nginx), API Styles (REST, GraphQL, gRPC, WebSockets/SSE), CAP Theorem & Consistency.
+
+
+### Ref 8 — DevOps Engineering Roadmap 2027 & 4 Portfolio Projects (`share/r/1GuSCmZQiq/`) [ADDED v2.1.0]
+- **Canonical URL:** `https://www.facebook.com/reel/1374559841280052`
+- **Creator:** `HelloWorldavani`
+- **Hashtags:** `#devops #trending #fyp #cloudcomputing #jobopportunity`
+- **Extracted Structure (92 roadmap items across 8 slides + 4 portfolio projects, 23/24 project pills readable):**
+  - **Slide 1 — Linux & OS:** Fundamentals, Commands, File System, Permissions, Users & Groups, Process Management, Package Management, Shell/Bash Scripting, Cron Jobs, System Monitoring.
+  - **Slide 2 — Networking:** OSI Model, TCP/IP Model, IP Addressing, Subnetting, DNS, DHCP, HTTP/HTTPS, TCP/UDP, Ports & Protocols, Firewalls, Load Balancing, VPN.
+  - **Slide 3 — CI/CD & Automation:** Jenkins, GitHub Actions, GitLab CI/CD, Build/Test/Deploy Automation, Pipeline Config & Triggers, Artifact/Release Management, Rollbacks.
+  - **Slide 4 — Programming & Version Control:** Bash (variables, functions, loops, conditionals, file/error handling), Git, GitHub, Branches & Merging, Commit/Push, Git Workflows, GitHub Actions.
+  - **Slide 5 — Docker & Containers:** Images, Containers, Dockerfile, Docker Compose, Volumes, Networks, Registries, Security, Multi-stage builds, Image Optimization, Deployment.
+  - **Slide 6 — Kubernetes:** Architecture, Pods, Deployments, Services, Namespaces, ConfigMaps, Secrets, Ingress, Persistent Volumes (PV/PVC), HPA, Helm Charts, Monitoring.
+  - **Slide 7 — Cloud & Infrastructure:** AWS (`EC2`, `S3`, `IAM`, `VPC`), Azure Fundamentals, Terraform, IaC, Ansible, CloudFormation, Auto Scaling, Cloud Security.
+  - **Slide 8 — Monitoring & Observability:** Prometheus, Grafana, ELK Stack, Loki, App/Perf Monitoring, Log Management, Metrics, Distributed Tracing, Alerting, Health Checks, Incident Management.
+  - **Slide 9 — 4 DevOps Portfolio Projects:**
+    1. Kubernetes Deployment Project (YAML manifests, rolling update/rollback, Services & Ingress, scaling/auto-healing, monitoring/logging, security).
+    2. Dockerized Web Application (Dockerfile, Compose, container registry, vulnerability scanning, monitoring/logging).
+    3. Complete AWS Infrastructure using Terraform (VPC/Subnets/IGW, EC2/S3/RDS, IAM/Security Groups, CloudWatch, Auto Scaling/HA).
+    4. Automated CI/CD Pipeline using Jenkins (pipeline design, setup, Git integration, build/test automation, deployment strategies; *6th pill item obscured by caption overlay — not guessed*).
+- **New Sections Added in `v2.1.0` From Gap Analysis:**
+  - `S1.1.2.6` — Linux Filesystem Hierarchy, Users/Groups & Package Management
+  - `S1.1.3.5` — OSI & TCP/IP Models, IP Addressing, Subnetting (CIDR), DHCP & Common Ports
+  - `S3.1.1.3` — Core AWS Services Primer & CloudFormation (with Azure/GCP Equivalents)
+  - `S3.3.1.4` — Docker Compose & Docker Networks
+  - `S3.4.1.6` — Kubernetes Architecture & Persistent Volumes (PV / PVC)
+  - `S4.5.1.1` — 4 DevOps Engineering Portfolio Projects (new Module `M4.5`)
+  - Plus `S1.1.2.4` enriched with Bash variables/functions/loops/conditionals/file & error handling.
 
 
 ---
@@ -4261,7 +4524,7 @@ Domain (D1 .. D8)
 
 ---
 
-# Part 4: 1-to-1 Reference Coverage Checklist (145/145)
+# Part 4: 1-to-1 Reference Coverage Checklist
 
 # 1-to-1 Reference Coverage Verification Checklist (v2.0)
 

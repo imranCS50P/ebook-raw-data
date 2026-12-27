@@ -125,3 +125,31 @@
   - *Survive failure:* `13 Circuit breaker` ("a dependency is down"), `14 Health checks` ("is that server alive?"), `15 Failover` ("the primary just died")
 - **Key Insight Captured From Reel Caption:** *"Naming the pattern is the easy half. Strong candidates also say what it costs. Caching? Stale data. Replication? Lag."* — Every System Design section explicitly includes **Trade-offs & Costs**!
 - **Missing Prerequisites & Related Gaps Added:** Client-Server, Monolith vs Microservices, SQL vs NoSQL, Horizontal vs Vertical Scaling, Reverse Proxy (Nginx), API Styles (REST, GraphQL, gRPC, WebSockets/SSE), CAP Theorem & Consistency.
+
+
+### Ref 8 — DevOps Engineering Roadmap 2027 & 4 Portfolio Projects (`share/r/1GuSCmZQiq/`) [ADDED v2.1.0]
+- **Canonical URL:** `https://www.facebook.com/reel/1374559841280052`
+- **Creator:** `HelloWorldavani`
+- **Hashtags:** `#devops #trending #fyp #cloudcomputing #jobopportunity`
+- **Extracted Structure (92 roadmap items across 8 slides + 4 portfolio projects, 23/24 project pills readable):**
+  - **Slide 1 — Linux & OS:** Fundamentals, Commands, File System, Permissions, Users & Groups, Process Management, Package Management, Shell/Bash Scripting, Cron Jobs, System Monitoring.
+  - **Slide 2 — Networking:** OSI Model, TCP/IP Model, IP Addressing, Subnetting, DNS, DHCP, HTTP/HTTPS, TCP/UDP, Ports & Protocols, Firewalls, Load Balancing, VPN.
+  - **Slide 3 — CI/CD & Automation:** Jenkins, GitHub Actions, GitLab CI/CD, Build/Test/Deploy Automation, Pipeline Config & Triggers, Artifact/Release Management, Rollbacks.
+  - **Slide 4 — Programming & Version Control:** Bash (variables, functions, loops, conditionals, file/error handling), Git, GitHub, Branches & Merging, Commit/Push, Git Workflows, GitHub Actions.
+  - **Slide 5 — Docker & Containers:** Images, Containers, Dockerfile, Docker Compose, Volumes, Networks, Registries, Security, Multi-stage builds, Image Optimization, Deployment.
+  - **Slide 6 — Kubernetes:** Architecture, Pods, Deployments, Services, Namespaces, ConfigMaps, Secrets, Ingress, Persistent Volumes (PV/PVC), HPA, Helm Charts, Monitoring.
+  - **Slide 7 — Cloud & Infrastructure:** AWS (`EC2`, `S3`, `IAM`, `VPC`), Azure Fundamentals, Terraform, IaC, Ansible, CloudFormation, Auto Scaling, Cloud Security.
+  - **Slide 8 — Monitoring & Observability:** Prometheus, Grafana, ELK Stack, Loki, App/Perf Monitoring, Log Management, Metrics, Distributed Tracing, Alerting, Health Checks, Incident Management.
+  - **Slide 9 — 4 DevOps Portfolio Projects:**
+    1. Kubernetes Deployment Project (YAML manifests, rolling update/rollback, Services & Ingress, scaling/auto-healing, monitoring/logging, security).
+    2. Dockerized Web Application (Dockerfile, Compose, container registry, vulnerability scanning, monitoring/logging).
+    3. Complete AWS Infrastructure using Terraform (VPC/Subnets/IGW, EC2/S3/RDS, IAM/Security Groups, CloudWatch, Auto Scaling/HA).
+    4. Automated CI/CD Pipeline using Jenkins (pipeline design, setup, Git integration, build/test automation, deployment strategies; *6th pill item obscured by caption overlay — not guessed*).
+- **New Sections Added in `v2.1.0` From Gap Analysis:**
+  - `S1.1.2.6` — Linux Filesystem Hierarchy, Users/Groups & Package Management
+  - `S1.1.3.5` — OSI & TCP/IP Models, IP Addressing, Subnetting (CIDR), DHCP & Common Ports
+  - `S3.1.1.3` — Core AWS Services Primer & CloudFormation (with Azure/GCP Equivalents)
+  - `S3.3.1.4` — Docker Compose & Docker Networks
+  - `S3.4.1.6` — Kubernetes Architecture & Persistent Volumes (PV / PVC)
+  - `S4.5.1.1` — 4 DevOps Engineering Portfolio Projects (new Module `M4.5`)
+  - Plus `S1.1.2.4` enriched with Bash variables/functions/loops/conditionals/file & error handling.
